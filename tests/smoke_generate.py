@@ -1,6 +1,6 @@
 """
 End-to-end grounding smoke test.
-Run with: venv_actual/bin/python -m tests.smoke_generate
+Run with: python -m tests.smoke_generate
 
 For each query, ask yourself:
   Could this response have come from anywhere other than the retrieved chunks printed above it?
